@@ -89,6 +89,7 @@ function lalg_recurring_event_support_attach_cloned_series_to_group(&$form, \Dru
 
 function lalg_recurring_event_support_form_eventinstance_lalg_event_edit_form_alter(&$form, \Drupal\Core\Form\FormStateInterface $form_state, $form_id) {
     $form['#attached']['library'][] = 'lalg_recurring_event_support/lalg_recurring_event_support.edit_instance_form';
+	$form['#attached']['library'][] = 'lalg_recurring_event_support/lalg_recurring_event_support.series_details_display';
 }
 
 function lalg_recurring_event_support_recurring_events_event_instances_pre_create_alter(&$event_instances, EventSeries $event) {

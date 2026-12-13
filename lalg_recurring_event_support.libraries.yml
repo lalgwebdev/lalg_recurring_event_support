@@ -13,3 +13,11 @@ lalg_recurring_event_support.edit_instance_form:
     - core/drupal
     - core/jquery
     - core/editor
+lalg_recurring_event_support.series_details_display:
+  version: 1.x
+  js:
+    js/lalg_recurring_event_support_series_details.js: { attributes: { defer: true } }
+  dependencies:
+    - core/drupal
+    - core/jquery
+    - core/editor
